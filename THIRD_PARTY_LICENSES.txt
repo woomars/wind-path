@@ -28,3 +28,68 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+========================================================================
+지도 자료 / Map data (places/asan-*)
+========================================================================
+
+© OpenStreetMap contributors — Open Database License (ODbL) 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+places/ 폴더의 물·땅 쓰임·길·철도·건물 자료(asan-u.png, asan-l.png, asan-s.png, asan-b.bin,
+asan-r.bin, asan-w.bin, asan-t.bin, asan-m.json)는 OpenStreetMap 자료(Geofabrik 추출본)를
+가공해 만든 파생 데이터베이스이며, 같은 ODbL 1.0 으로 제공합니다. 빈 시가지의 건물 일부와
+건물 높이는 어림한 것이라 실제와 다릅니다.
+The files in places/ listed above are a derivative database made from OpenStreetMap data and are
+made available under the ODbL 1.0. Some buildings and heights are estimated.
+
+땅 높이(asan-h.png): NASA SRTM — Public Domain. 숲 자료(같은 파일의 B 채널)는 OpenStreetMap 파생(ODbL 1.0).
+Elevation (asan-h.png): NASA SRTM, public domain. Its forest channel is derived from OpenStreetMap (ODbL 1.0).
+
+========================================================================
+배경 음악 / Music recordings (music/*.m4a)
+========================================================================
+
+모든 녹음은 AAC 로 다시 압축하고 소리 크기를 맞추었습니다(변경 사항).
+All recordings were re-encoded to AAC and levelled in loudness (changes made).
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/   CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+- music/goldberg-aria.m4a — 바흐 — 골드베르크 변주곡 「아리아」 / 이시자카 기미코 — CC0
+  https://archive.org/details/OpenGoldbergVariations
+- music/nocturne-9-2.m4a — 쇼팽 — 녹턴 Op.9-2 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/prelude-28-15.m4a — 쇼팽 — 전주곡 Op.28-15 「빗방울」 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/prelude-28-13.m4a — 쇼팽 — 전주곡 Op.28-13 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/waltz-a-minor.m4a — 쇼팽 — 왈츠 가단조(유작) / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/traumerei.m4a — 슈만 — 「트로이메라이」 / Musopen — Public Domain
+  https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_vii._dreaming.ogg
+- music/gondola-30-6.m4a — 멘델스존 — 「베네치아의 뱃노래」 Op.30-6 / Membeth — CC0
+  https://commons.wikimedia.org/wiki/File:Mendelssohn.Venetianisches.Gondellied.opus.30.6.ogg
+- music/schubert-664-2.m4a — 슈베르트 — 소나타 D.664 2악장 / Musopen — Public Domain
+  https://archive.org/details/MusopenCollectionAsFlac
+- music/grieg-concerto-2.m4a — 그리그 — 피아노 협주곡 2악장 아다지오 / Musopen — Public Domain
+  https://commons.wikimedia.org/wiki/File:Edvard_Grieg_-_piano_concerto_in_a_minor,_op._16_-_ii._adagio.ogg
+- music/moonlight-1.m4a — 베토벤 — 「월광」 1악장 / 폴 피트먼 — Public Domain
+  https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_sonata_no._14_in_c_sharp_minor_%27moonlight%27,_op._27_no._2_-_i._adagio_sostenuto.ogg
+- music/pathetique-2.m4a — 베토벤 — 「비창」 2악장 / 폴 피트먼 — CC0
+  https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_II._Adagio_cantabile.ogg
+- music/nocturne-27-2.m4a — 쇼팽 — 녹턴 Op.27-2 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/nocturne-9-1.m4a — 쇼팽 — 녹턴 Op.9-1 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/nocturne-c-sharp.m4a — 쇼팽 — 녹턴 올림다단조(유작) / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/nocturne-72-1.m4a — 쇼팽 — 녹턴 Op.72-1 / Musopen — CC0
+  https://archive.org/details/musopen-chopin
+- music/child-asleep.m4a — 슈만 — 「잠드는 아이」 / Musopen — Public Domain
+  https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_xii._child_falling_asleep.ogg
+- music/schubert-784-2.m4a — 슈베르트 — 소나타 D.784 2악장 / Musopen — Public Domain
+  https://archive.org/details/MusopenCollectionAsFlac
+- music/clair-de-lune.m4a — 드뷔시 — 「달빛」 / 라우런스 후드하르트 — CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+- music/gymnopedie-1.m4a — 사티 — 짐노페디 1번 / 케빈 매클라우드 — CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3
