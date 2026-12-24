@@ -93,3 +93,15 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/   CC0: https://creativec
   https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
 - music/gymnopedie-1.m4a — 사티 — 짐노페디 1번 / 케빈 매클라우드 — CC BY 3.0
   https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_(ISRC_USUAN1100787).mp3
+
+========================================================================
+바람 소리 / Wind recordings (sound/*.m4a)
+========================================================================
+
+두 녹음 모두 CC0 입니다. 필요한 부분을 잘라 소리 크기를 맞추고 AAC 로 압축했습니다(변경 사항).
+Both recordings are CC0; trimmed, levelled and re-encoded to AAC (changes made).
+
+- sound/field-wind.m4a — BigSoundBank #0595 — CC0
+  https://bigsoundbank.com/wind-s0595.html
+- sound/forest-wind.m4a — BigSoundBank #0904 「Forest: wind in the trees」 — CC0
+  https://bigsoundbank.com/forest-wind-in-the-trees-s0904.html
