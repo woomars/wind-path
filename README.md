@@ -7,7 +7,7 @@
 - 좌우로 쓸기: 바람의 방향 / 위아래로 쓸기: 상승풍·하강풍 / 톡 누르기: 그쪽으로 한 번
 - 살살 쓸면 산들바람, 휙 쓸면 센바람. 손을 떼면 바람이 알아서 비행기를 이끕니다.
 
-시험판이며, 개인 재미를 위한 비상업 프로젝트입니다. 이 저장소에는 빌드된 결과만 있습니다. 코드와 직접 만든 그림은 MIT 라이선스([LICENSE](LICENSE))입니다.
+개인 재미를 위한 비상업 프로젝트입니다. 이 저장소에는 빌드된 결과만 있습니다. 코드와 직접 만든 그림은 MIT 라이선스([LICENSE](LICENSE))입니다.
 
 - 3D 화면: [three.js](https://threejs.org/) 0.187.0 — MIT License, Copyright © 2010-2026 three.js authors ([전문](THIRD_PARTY_LICENSES.txt))
 - 지도: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL 1.0. `places/` 의 가공 자료도 ODbL 1.0 으로 제공합니다. 땅 높이는 NASA SRTM(퍼블릭 도메인). 건물 일부와 높이는 어림한 것입니다.
@@ -20,7 +20,7 @@
 
 **Open:** https://woomars.github.io/wind-path/
 
-A prototype, and a personal, non-commercial project. This repository holds the built files only. Code and original artwork are under the MIT License ([LICENSE](LICENSE)); built with three.js (MIT, [full text](THIRD_PARTY_LICENSES.txt)). Map data © OpenStreetMap contributors (ODbL 1.0, as are the derived files in `places/`); elevation NASA SRTM. Music: “Clair de lune” by Laurens Goedhart and “Gymnopédie No. 1” by Kevin MacLeod under CC BY 3.0, the rest CC0 or public domain; wind recordings from BigSoundBank (CC0) ([credits](THIRD_PARTY_LICENSES.txt)).
+A personal, non-commercial project. This repository holds the built files only. Code and original artwork are under the MIT License ([LICENSE](LICENSE)); built with three.js (MIT, [full text](THIRD_PARTY_LICENSES.txt)). Map data © OpenStreetMap contributors (ODbL 1.0, as are the derived files in `places/`); elevation NASA SRTM. Music: “Clair de lune” by Laurens Goedhart and “Gymnopédie No. 1” by Kevin MacLeod under CC BY 3.0, the rest CC0 or public domain; wind recordings from BigSoundBank (CC0) ([credits](THIRD_PARTY_LICENSES.txt)).
 
 ## 日本語
 
@@ -28,4 +28,4 @@ A prototype, and a personal, non-commercial project. This repository holds the b
 
 **開く:** https://woomars.github.io/wind-path/
 
-試作版で、個人の非商用プロジェクトです。このリポジトリにはビルド済みファイルだけがあります。コードと自作の画像は MIT License（[LICENSE](LICENSE)）、three.js は MIT License（[全文](THIRD_PARTY_LICENSES.txt)）です。地図データ © OpenStreetMap contributors（ODbL 1.0、`places/` の加工データも同じ）、標高は NASA SRTM。音楽の出典は [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
+個人の非商用プロジェクトです。このリポジトリにはビルド済みファイルだけがあります。コードと自作の画像は MIT License（[LICENSE](LICENSE)）、three.js は MIT License（[全文](THIRD_PARTY_LICENSES.txt)）です。地図データ © OpenStreetMap contributors（ODbL 1.0、`places/` の加工データも同じ）、標高は NASA SRTM。音楽の出典は [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
